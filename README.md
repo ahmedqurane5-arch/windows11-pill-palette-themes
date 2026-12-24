@@ -6,12 +6,24 @@ A minimal, high-resolution **4K (3840×2160)** wallpaper and **Windows 11 Theme*
 
 ## Previews
 
-| Light | Dark |
-| :---: | :---: |
-| [previews/01.png] | [previews/02.png] |
-| [previews/03.png] | [previews/04.png] |
-| [previews/05.png] | [previews/06.png] |
-
+<table>
+  <tr>
+    <th>Light</th>
+    <th>Dark</th>
+  </tr>
+  <tr>
+    <td><img src="previews/01.png" width="420" alt="Preview 01"></td>
+    <td><img src="previews/02.png" width="420" alt="Preview 02"></td>
+  </tr>
+  <tr>
+    <td><img src="previews/03.png" width="420" alt="Preview 03"></td>
+    <td><img src="previews/04.png" width="420" alt="Preview 04"></td>
+  </tr>
+  <tr>
+    <td><img src="previews/05.png" width="420" alt="Preview 05"></td>
+    <td><img src="previews/06.png" width="420" alt="Preview 06"></td>
+  </tr>
+</table>
 ---
 
 ## Included Themes & 4K Wallpapers
