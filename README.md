@@ -28,16 +28,50 @@ A minimal, high-resolution **4K (3840×2160)** wallpaper and **Windows 11 Theme*
 
 ## Included Themes & 4K Wallpapers
 
-| Palette | Mode | Theme (`.deskthemepack`) | 4K Wallpaper (`PNG`) |
-| :--- | :---: | :--- | :--- |
-| **Blue Palette** | Light | [Download](themes/Blue-Palette-Light.deskthemepack) | [Download](wallpapers/blue-palette-light-4k.png) |
-| **Blue Palette** | Dark | [Download](themes/Blue-Palette-Dark.deskthemepack) | [Download](wallpapers/blue-palette-dark-4k.png) |
-| **Warm Palette** | Light | [Download](themes/Warm-Palette-Light.deskthemepack) | [Download](wallpapers/warm-palette-light-4k.png) |
-| **Warm Palette** | Dark | [Download](themes/Warm-Palette-Dark.deskthemepack) | [Download](wallpapers/warm-palette-dark-4k.png) |
-| **NEO Green** | Light | [Download](themes/NEO-Green-Light.deskthemepack) | [Download](wallpapers/neo-green-light-4k.png) |
-| **NEO Green** | Dark | [Download](themes/NEO-Green-Dark.deskthemepack) | [Download](wallpapers/neo-green-dark-4k.png) |
-
----
+<table>
+  <tr>
+    <th>Palette</th>
+    <th>Mode</th>
+    <th>Theme (<code>.deskthemepack</code>)</th>
+    <th>4K Wallpaper (<code>PNG</code>)</th>
+  </tr>
+  <tr>
+    <td><strong>Blue Palette</strong></td>
+    <td>Light</td>
+    <td><a href="https://github.com/ahmedqurane5-arch/windows11-pill-palette-themes/raw/main/themes/Blue-Palette-Light.deskthemepack">Download</a></td>
+    <td><a href="https://github.com/ahmedqurane5-arch/windows11-pill-palette-themes/raw/main/wallpapers/blue-palette-light-4k.png" download>Download</a></td>
+  </tr>
+  <tr>
+    <td><strong>Blue Palette</strong></td>
+    <td>Dark</td>
+    <td><a href="https://github.com/ahmedqurane5-arch/windows11-pill-palette-themes/raw/main/themes/Blue-Palette-Dark.deskthemepack">Download</a></td>
+    <td><a href="https://github.com/ahmedqurane5-arch/windows11-pill-palette-themes/raw/main/wallpapers/blue-palette-dark-4k.png" download>Download</a></td>
+  </tr>
+  <tr>
+    <td><strong>Warm Palette</strong></td>
+    <td>Light</td>
+    <td><a href="https://github.com/ahmedqurane5-arch/windows11-pill-palette-themes/raw/main/themes/Warm-Palette-Light.deskthemepack">Download</a></td>
+    <td><a href="https://github.com/ahmedqurane5-arch/windows11-pill-palette-themes/raw/main/wallpapers/warm-palette-light-4k.png" download>Download</a></td>
+  </tr>
+  <tr>
+    <td><strong>Warm Palette</strong></td>
+    <td>Dark</td>
+    <td><a href="https://github.com/ahmedqurane5-arch/windows11-pill-palette-themes/raw/main/themes/Warm-Palette-Dark.deskthemepack">Download</a></td>
+    <td><a href="https://github.com/ahmedqurane5-arch/windows11-pill-palette-themes/raw/main/wallpapers/warm-palette-dark-4k.png" download>Download</a></td>
+  </tr>
+  <tr>
+    <td><strong>NEO Green</strong></td>
+    <td>Light</td>
+    <td><a href="https://github.com/ahmedqurane5-arch/windows11-pill-palette-themes/raw/main/themes/NEO-Green-Light.deskthemepack">Download</a></td>
+    <td><a href="https://github.com/ahmedqurane5-arch/windows11-pill-palette-themes/raw/main/wallpapers/neo-green-light-4k.png" download>Download</a></td>
+  </tr>
+  <tr>
+    <td><strong>NEO Green</strong></td>
+    <td>Dark</td>
+    <td><a href="https://github.com/ahmedqurane5-arch/windows11-pill-palette-themes/raw/main/themes/NEO-Green-Dark.deskthemepack">Download</a></td>
+    <td><a href="https://github.com/ahmedqurane5-arch/windows11-pill-palette-themes/raw/main/wallpapers/neo-green-dark-4k.png" download>Download</a></td>
+  </tr>
+</table>
 
 ## How to Install
 
